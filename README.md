@@ -2,7 +2,7 @@
 
 **Find a greener solvent for a compound you already work with.**
 
-![How Solvent Scout works: a compound goes into a model that combines physics and machine learning, five tasks use it, and you get a figure, a ranked list and a range for every answer.](docs/solvent-scout-overview.svg)
+![The five tasks in Solvent Scout: screen solvents, recrystallize, replace a solvent, antisolvent pairs and solvent mixture. Each starts from a compound and a temperature and ends in a figure with a 90% range. The first three were tested on compounds the model had never seen; antisolvent pairs and mixtures are not validated.](docs/solvent-scout-overview.svg)
 
 Draw a compound (or paste its SMILES) and Solvent Scout estimates how well it dissolves in 154 common solvents, next to each solvent's green score. Every answer comes with a range, so you can see how sure the model is before you spend a day at the bench.
 
@@ -59,6 +59,6 @@ Found a bug, or something confusing? Please open an issue on this page's **Issue
 - Solubility data: BigSolDB v2.2, CC BY 4.0. Krasnov et al., *Scientific Data* 2025, doi:[10.1038/s41597-025-05559-8](https://doi.org/10.1038/s41597-025-05559-8).
 - Green scores: GSK solvent sustainability guide, Alder et al., *Green Chemistry* 2016, 18, 3879.
 - Solvent properties (Hansen parameters, dielectric constants, refractive indices, dipole moments): public tables as shipped in the `chemicals` package.
-- Built with RDKit, XGBoost, FastAPI, NumPy, pandas, SciPy and the JSME structure editor (BSD licence). Fonts: Bricolage Grotesque and Instrument Sans (SIL Open Font License). These components keep their own licences.
+- Built with RDKit, XGBoost, FastAPI, NumPy, pandas, SciPy and the JSME structure editor (BSD licence). Fonts: Archivo and Chivo Mono (SIL Open Font License). These components keep their own licences.
 
 Copyright (c) Lihas Borkar. All rights reserved.

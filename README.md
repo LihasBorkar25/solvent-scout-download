@@ -8,20 +8,17 @@ Draw a compound (or paste its SMILES) and Solvent Scout estimates how well it di
 
 ## Download
 
-**Windows 10 or 11 (64-bit).** Open the [latest release](../../releases/latest) and download one of these:
-
-- `SolventScout-Setup.exe`: installs for your user, no administrator rights needed.
-- `SolventScout-windows.zip`: unzip it anywhere and open `SolventScout.exe`.
+**Windows 10 or 11 (64-bit).** Open the [latest release](../../releases/latest) and download `SolventScout-windows.zip` (about 260 MB). Unzip it first (right-click, Extract All), then open `SolventScout.exe` inside the `SolventScout` folder. Don't run it from inside the zip, because it needs the files next to it.
 
 You need Microsoft Edge (it comes with Windows) or Google Chrome, about 500 MB of disk space and 1 GB of free memory. There is no Mac version yet.
 
-**The first time you run it**, Windows may say "Windows protected your PC". The app is not signed with a paid certificate yet. Click **More info**, then **Run anyway**. Some antivirus programs also distrust unsigned apps; the release notes list the file's SHA-256 checksum so you can check that your download is the one that was published.
+**The first time you run it**, Windows may say "Windows protected your PC". The app is not signed with a paid certificate yet. Click **More info**, then **Run anyway**. Some antivirus programs also distrust unsigned apps; the release notes list the zip's SHA-256 checksum so you can check that your download is the one that was published.
 
-The window opens at once with a loading page while the models load, which takes a few seconds. Close the window to quit.
+The window opens at once with a loading page while the models load. That takes a few seconds, and up to half a minute the first time while Windows checks the new files. Close the window to quit.
 
 **Your data stays on your computer.** The app only talks to itself. Nothing you type, draw or log is sent anywhere. Results you log under Experiments are saved in `%LOCALAPPDATA%\SolventScout`.
 
-**To remove it,** uninstall it from Windows Settings (installer) or delete its folder (zip). You can also delete `%LOCALAPPDATA%\SolventScout`.
+**To remove it,** delete the `SolventScout` folder. You can also delete `%LOCALAPPDATA%\SolventScout`.
 
 ## What you can do with it
 
